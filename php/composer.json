@@ -2,7 +2,7 @@
     "name": "wimulkeman/dutch-sentiment-analyse",
     "description": "Sentiment analyse for texts",
     "require": {
-        "guzzlehttp/guzzle": "7.15.1"
+        "guzzlehttp/guzzle": "7.15.2"
     },
     "authors": [
         {
